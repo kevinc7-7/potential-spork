@@ -1,3 +1,5 @@
+![description of image](./potential-spork.png)
+
 # potential-spork
 
 **This is bold**
