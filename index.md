@@ -4,6 +4,10 @@
 
 **This is bold**
 
+*this is italic*
+
+click here: [🕴️](./😊.md)
+
 1. Sometimes
 2. I
 3. Sleep
@@ -16,3 +20,40 @@
 ```
 print("k")
 ```
+
+
+
+
+
+
+
+dude i'm so hungry i could eat a
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
+            .''
+  ._.-.___.' (`\
+ //(        ( `'
+'/ )\ ).__. ) 
+' <' `\ ._/'\
+   `   \     \
+```
+
+
+
+
+
+
+
+wait what was that
